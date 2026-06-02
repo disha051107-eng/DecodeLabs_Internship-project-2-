@@ -1,0 +1,34 @@
+===== FLOWER PREDICTION =====
+sepal Length: 4.5
+Sepal Width: 2.5
+Petal Length: 1.5
+Petal Width: 0.5
+
+Predicted Flower Type:
+setosa
+
+Do you want to predict another flower? (yes/no): yes
+
+===== FLOWER PREDICTION =====
+sepal Length: 5.0
+Sepal Width: 2.5
+Petal Length: 3.5
+Petal Width: 1.7
+
+Predicted Flower Type:
+versicolor
+
+Do you want to predict another flower? (yes/no): yes
+
+===== FLOWER PREDICTION =====
+sepal Length: 5.0
+Sepal Width: 2.3
+Petal Length: 4.7
+Petal Width: 1.5
+
+Predicted Flower Type:
+virginica
+
+Do you want to predict another flower? (yes/no): no
+
+Program Ended.
